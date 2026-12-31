@@ -248,13 +248,15 @@ window.BIRTHDAY_CONFIG = {
     signature: "— Yours, Always & Always"
   },
 
-  // ---- Section 10: Optional Background Music ----
-  // Music NEVER autoplays with sound. It only starts when she taps the play button.
+  // ---- Section 10: Background Music ----
+  // Plays automatically in a continuous loop when entering the site.
+  // If a browser blocks unmuted autoplay, playback starts on the very first tap/click/keypress.
   // To use your own MP3 song, put it in e.g. `audio/our-song.mp3` and set `audioSrc: "audio/our-song.mp3"`.
   // Leave `audioSrc: ""` to play the built-in gentle romantic music-box melody!
   music: {
     title: "A Melody For You",
     artist: "Romantic Music Box",
-    audioSrc: ""
+    audioSrc: "audio/melody.mp3",
+    autoplay: true
   }
 };
