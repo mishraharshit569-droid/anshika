@@ -1039,9 +1039,11 @@
     if (audio) {
       audio.loop = true;
       audio.preload = "auto";
+      audio.muted = false;
       if (customSrc) {
         if (audio.getAttribute("src") !== customSrc) {
           audio.src = customSrc;
+          audio.load();
         }
       } else {
         audio.pause();
@@ -1172,7 +1174,7 @@
       });
     }
 
-    const unlockEvents = ["pointerdown", "click", "keydown", "touchstart"];
+    const unlockEvents = ["pointerdown", "touchend", "click", "keydown"];
     let unlockActive = false;
 
     const removeUnlockListeners = () => {
