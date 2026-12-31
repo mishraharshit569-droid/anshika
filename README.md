@@ -15,12 +15,4 @@ Open [config.js](config.js) in any text editor to personalize everything:
 7. **Final Surprise**: Customize `finalSurprise` message, promise quote, and closing signature.
 8. **Background Music**: Automatically plays `audio/melody.mp3` in a continuous loop when entering the site (if a browser blocks unmuted autoplay, playback starts on the first tap, click, or keypress). To use another song, drop an MP3 into `audio/` and update `music.audioSrc` in `config.js` (or leave `audioSrc: ""` for the built-in music-box melody). Set `music.autoplay: false` to disable autoplay.
 
-## How to View
 
-Simply double-click `index.html` in any modern browser, or serve the folder locally:
-
-```powershell
-python -m http.server 8000
-```
-
-Then visit `http://localhost:8000`.
