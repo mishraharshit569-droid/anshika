@@ -41,14 +41,14 @@ const memories = [
     rotation: -1.8
   },
   {
-    image: "images/img (1).jpg",
+    image: "images/img (9).jpg",
     caption: "Flowers still can't compete with you 🌸",
     date: "Morning Blooms",
     note: "If I could, I would fill every corner of your world with fresh roses and soft mornings.",
     rotation: 3.4
   },
   {
-    image: "images/img (9).jpg",
+    image: "images/img (1).jpg",
     caption: "Walking through life hand in hand 💞",
     date: "Blossom Walk",
     note: "With you, even the simplest walk becomes a chapter I never want to end.",
