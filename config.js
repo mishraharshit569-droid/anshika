@@ -20,42 +20,42 @@
 // Easily editable Polaroid memories array (Section 4)
 const memories = [
   {
-    image: "images/IMG_20260610_152218000.jpg",
+    image: "images/img (10).jpg",
     caption: "Your beautiful smile ❤️",
     date: "Our Special Day",
     note: "Every ordinary afternoon somehow turns into my favorite memory the moment you're beside me.",
     rotation: -3.2
   },
   {
-    image: "images/IMG-20251021-WA0008.jpg",
+    image: "images/img (3).jpg",
     caption: "A memory I will always cherish 💗",
     date: "Golden Sunset",
     note: "The sky was painted in pink and lavender, yet I still couldn't stop looking at you.",
     rotation: 2.6
   },
   {
-    image: "images/IMG_20260618_200728501.jpg",
+    image: "images/img (6).jpg",
     caption: "Soft lights, warm tea, and your laugh ✨",
     date: "Under The Fairy Lights",
     note: "Time genuinely feels slower whenever we talk late into the evening like this.",
     rotation: -1.8
   },
   {
-    image: "images/Screenshot_20231129_205910_Instagram.jpg",
+    image: "images/img (1).jpg",
     caption: "Flowers still can't compete with you 🌸",
     date: "Morning Blooms",
     note: "If I could, I would fill every corner of your world with fresh roses and soft mornings.",
     rotation: 3.4
   },
   {
-    image: "images/IMG_20260609_193427186.jpg",
+    image: "images/img (9).jpg",
     caption: "Walking through life hand in hand 💞",
     date: "Blossom Walk",
     note: "With you, even the simplest walk becomes a chapter I never want to end.",
     rotation: -2.7
   },
   {
-    image: "images/Snapchat-1908987150.jpg",
+    image: "images/img (8).jpg",
     caption: "A thousand wishes, every one is you 🌙",
     date: "Forever",
     note: "Looking up at the stars only reminds me how lucky I am that our paths crossed.",
@@ -111,7 +111,7 @@ const timelineMoments = [
     location: "Chapter One",
     description: "Sunlight fell softly across your face as you leaned right into my arms—one quiet hug that felt like home from the very start.",
     icon: "✨",
-    image: "images/20230103_155741.jpg"
+    image: "images/img (2).jpg"
   },
   {
     date: "June 2026 · Evening Walk",
@@ -119,7 +119,7 @@ const timelineMoments = [
     location: "Park Stroll",
     description: "Under the evening trees with nowhere to rush, just walking beside you turned a simple stroll into a memory I'll always treasure.",
     icon: "🌸",
-    image: "images/IMG_20260609_193427186.jpg"
+    image: "images/img (5).jpg"
   },
   {
     date: "May 2026 · Timeless Grace",
@@ -127,7 +127,7 @@ const timelineMoments = [
     location: "My Favorite Portrait",
     description: "In your saree and tiny bindi, with the calmest smile—every time I look at this photo, I fall in love with your simplicity all over again.",
     icon: "💗",
-    image: "images/IMG-20260503-WA0011.jpg"
+    image: "images/img (4).jpg"
   },
   {
     date: "Late-Night Comfort",
@@ -135,7 +135,7 @@ const timelineMoments = [
     location: "Heart to Heart",
     description: "Even in the quiet dim light, your little smile right beside me makes every tired night feel gentle, warm, and completely safe.",
     icon: "🌙",
-    image: "images/Snapchat-320980894.jpg"
+    image: "images/img (8).jpg"
   },
   {
     date: "Today · January 1",
@@ -143,7 +143,7 @@ const timelineMoments = [
     location: "Happy Birthday",
     description: "Cheek to cheek, happy and close—this is my favorite view in the whole world. Here's to your birthday, your joy, and every chapter still ahead of us.",
     icon: "👑",
-    image: "images/Screenshot_20260411-142246.png"
+    image: "images/img (11).jpg"
   }
 ];
 
@@ -166,7 +166,7 @@ window.BIRTHDAY_CONFIG = {
     title: "Happy Birthday, Princess! 👑",
     subtitle: "Today is all about you, your smile, and the happiness you bring into my life.",
     // Replace with her real photo path (e.g. "images/her-photo.jpg")
-    photo: "images/IMG-20260218-WA0010.jpg",
+    photo: "images/img (7).jpg",
     photoAlt: "A dreamy romantic bouquet for the birthday princess",
     photoCaption: "My Favorite Person in the World",
     wishes: [
