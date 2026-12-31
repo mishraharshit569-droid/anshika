@@ -135,7 +135,7 @@ const timelineMoments = [
     location: "Heart to Heart",
     description: "Even in the quiet dim light, your little smile right beside me makes every tired night feel gentle, warm, and completely safe.",
     icon: "🌙",
-    image: "images/img (8).jpg"
+    image: "images/img (7).jpg"
   },
   {
     date: "Today · January 1",
