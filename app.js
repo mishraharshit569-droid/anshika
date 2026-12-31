@@ -1122,8 +1122,7 @@
 
     const startPlayback = async (isAutoAttempt = false) => {
       if (customSrc && audio) {
-        if (!audio.paused) {
-          setUIState(true);
+        if (playing && !audio.paused && !audio.ended && audio.readyState >= 2) {
           return true;
         }
         try {
@@ -1218,15 +1217,23 @@
     });
 
     if (shouldAutoplay) {
-      // Attempt immediate playback; if blocked by browser autoplay policy,
-      // start seamlessly on the first click, tap, or keypress anywhere.
+      // Attach first-interaction listeners immediately (before the async play()
+      // promise settles) so even a very fast tap on the gift box unlocks audio.
+      attachUnlockListeners();
       startPlayback(true).then((started) => {
-        if (!started && !userPaused) {
-          attachUnlockListeners();
+        if (started) {
+          removeUnlockListeners();
         }
       });
     } else {
       setUIState(false, false);
+    }
+
+    if (customSrc && audio) {
+      audio.addEventListener("error", () => {
+        setUIState(false, false);
+        if (subtitle) subtitle.textContent = "Could not load audio file";
+      });
     }
   }
 
@@ -1235,6 +1242,7 @@
      ---------------------------------------------------------- */
   document.addEventListener("DOMContentLoaded", () => {
     hydrateContent();
+    initMusicPlayer();
     initAmbient();
     initOpeningScreen();
     initHero();
@@ -1244,7 +1252,6 @@
     initCelebration();
     initTimeline();
     initFinalSurprise();
-    initMusicPlayer();
     triggerReveals();
     initScrollTracking();
   });
